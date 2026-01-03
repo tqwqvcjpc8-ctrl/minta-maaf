@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>maafin aku yaaaa 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe3ec, #e6f0ff);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 22px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      animation: fade 1.2s ease;
+    }
+
+    h1 {
+      font-size: 1.7em;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1em;
+      line-height: 1.6;
+      margin-bottom: 22px;
+      color: #444;
+    }
+
+    button {
+      border: none;
+      background: #ff7fa6;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff5f91;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .heart {
+      font-size: 2.2em;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div id="p1">
+    <h1>sayaanggggg 🤍</h1>
+    <p>
+      aku tau kamu lagi kesel…  
+      aku tau aku bikin kamu capek.  
+      makanya aku bikin ini,  
+      soalnya aku gabisa diem aja 😞
+    </p>
+    <button onclick="next()">klik dikit yaa…</button>
+  </div>
+
+  <div id="p2" class="hidden">
+    <h1>maafin aku yaaaa 😞</h1>
+    <p>
+      sayaanggg, maafin aku yaaaa.  
+      tadi aku keras kepala banget,  
+      aku malah debat, malah emosi,  
+      padahal harusnya aku jagain perasaan kamu.  
+      aku nyesel banget tauuuu…
+    </p>
+    <button onclick="next()">aku masih mau ngomong</button>
+  </div>
+
+  <div id="p3" class="hidden">
+    <h1>aku salah…</h1>
+    <p>
+      aku tau omonganku tadi nyakitin 😔  
+      apalagi pas aku bilang aku bisa hidup tanpa kamu…  
+      itu bukan maksudku sayaanggg.  
+      aku kebawa emosi, aku salah.
+    </p>
+    <button onclick="next()">lanjut yaa</button>
+  </div>
+
+  <div id="p4" class="hidden">
+    <h1 class="heart">🤍</h1>
+    <p>
+      aku emang bisa hidup,  
+      tapi aku gamau hidup tanpa kamu 🤍  
+      <br><br>
+      aku sayang kamu,  
+      aku mau belajar,  
+      aku mau jadi lebih baik buat kamu.
+    </p>
+    <p><strong>maafin aku yaaaa sayaanggggg 🥺🤍</strong></p>
+  </div>
+</div>
+
+<script>
+  let i = 1;
+  function next() {
+    document.getElementById("p" + i).classList.add("hidden");
+    i++;
+    document.getElementById("p" + i).classList.remove("hidden");
+  }
+</script>
+
+</body>
+</html>
